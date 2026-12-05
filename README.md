@@ -8,6 +8,9 @@ A modern, responsive, high-performance static portfolio showcasing residential s
 
 ## Featured Technical Work
 
+- **[Obra Lingua](https://obra-lingua--vast-box-490218-s7.us-central1.hosted.app)**: Production Android 16 (API 36) TWA and progressive web app for residential construction and trade walkthroughs. Powered by single-pass Gemini 3.8 Flash, a 54-concept trade glossary, and Firebase App Hosting / Firestore, delivering two-way voice translation across 22 regional dialects in 12 languages with instant zero-install **Lingua Link** QR browser pairing, echo-guarded Push-to-Talk & Hands-Free modes, and bilingual photo recaps.
+  - [Google Play Store (`com.obralingua.myapp`)](https://play.google.com/store/apps/details?id=com.obralingua.myapp)
+  - [Live Web App](https://obra-lingua--vast-box-490218-s7.us-central1.hosted.app)
 - **[Blender Studio](https://github.com/GDME-LLC/BlenderStudio)**: Flagship native Pages plugin for OrcaSlicer connecting directly to Blender 5.2 LTS via a persistent TCP socket bridge (`:9999`). Includes live procedural generation, multi-angle EEVEE diagnostic renders, one-click Send to Plate, watertight mesh bisecting, and a multi-modal AI CAD copilot powered by Gemini 3.8 and local Ollama models.
   - [Orca Cloud Hub Listing](https://cloud.orcaslicer.com/app/plugins/shared-plugins/461ebb05-bc36-4247-bb6d-a8e92c32354b)
   - [GitHub Releases](https://github.com/GDME-LLC/BlenderStudio/releases)
@@ -20,6 +23,7 @@ A modern, responsive, high-performance static portfolio showcasing residential s
 - `index.html` — Semantic HTML5 structure with responsive hero, residential service video showcase, technical services, and featured portfolio grid.
 - `styles.css` — Custom dark-theme styling, CSS grid/flexbox layouts, responsive breakpoints, smooth animations, and typography.
 - `media/` — High-resolution brand assets, video showcases, and project media.
+  - `media/obra_lingua/` — Obra Lingua Play Store feature graphic and app icon.
   - `media/blender_studio/` — Blender Studio banner, diagnostic view showcases, and icons.
 
 ## Local Development
