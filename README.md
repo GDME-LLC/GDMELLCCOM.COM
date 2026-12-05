@@ -20,9 +20,12 @@ A modern, responsive, high-performance static portfolio showcasing residential s
 
 ## Site Structure
 
-- `index.html` — Semantic HTML5 structure with responsive hero, residential service video showcase, technical services, and featured portfolio grid.
-- `styles.css` — Custom dark-theme styling, CSS grid/flexbox layouts, responsive breakpoints, smooth animations, and typography.
+- `index.html` — Semantic HTML5 structure with responsive header drawer, hero, property services video showcase, technical capabilities, featured portfolio grid, and contact section.
+- `styles.css` — Shared design tokens, typography, obsidian theme surfaces, button system, uncropped featured banners, and progressive-enhancement reveal rules.
+- `desktop.css` — Dedicated desktop optimization (`min-width: 900px`) with wide editorial grid proportions, 2×2 feature blocks, and asymmetric hero split.
+- `mobile.css` — Dedicated mobile optimization (`max-width: 899px`) with collapsible navigation drawer, thumb-friendly full-width CTAs, and single-column card cadence.
 - `media/` — High-resolution brand assets, video showcases, and project media.
+  - `media/brand-logo-web.png` — Trimmed web-optimized header signature logo.
   - `media/obra_lingua/` — Obra Lingua Play Store feature graphic and app icon.
   - `media/blender_studio/` — Blender Studio banner, diagnostic view showcases, and icons.
 

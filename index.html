@@ -3,27 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Gabrial McCauley · GDME LLC — Hands-on residential and commercial property services in Greater Grand Traverse County, alongside production Android apps, web platforms, and 3D CAD engineering."
+    />
+    <meta name="theme-color" content="#07090e" />
     <title>Gabrial McCauley | GDME LLC</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307090e'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%233b82f6' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f8fafc' font-family='sans-serif' font-weight='800' font-size='26'%3EGM%3C/text%3E%3C/svg%3E"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="desktop.css" media="(min-width: 900px)" />
+    <link rel="stylesheet" href="mobile.css" media="(max-width: 899px)" />
+    <script>
+      if (
+        'IntersectionObserver' in window &&
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      ) {
+        document.documentElement.classList.add('js-ready');
+      }
+    </script>
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#home">
-          <img src="media/Gabrial-McCauley-white-high-res.png" alt="Gabrial McCauley" class="brand-logo" />
-          <span class="visually-hidden">Gabrial McCauley</span>
+          <img
+            src="media/brand-logo-web.png"
+            alt="Gabrial McCauley — GDME LLC"
+            class="brand-logo"
+          />
+          <span class="visually-hidden">Gabrial McCauley — GDME LLC</span>
         </a>
-        <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="mobile-menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
           <a href="#residential">Residential</a>
           <a href="#technical">Technical</a>
           <a href="#work">Work</a>
-          <a href="#contact">Contact</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="nav-cta">Get in touch</a>
         </nav>
       </div>
     </header>
@@ -32,116 +70,131 @@
       <section class="hero" id="home">
         <div class="container hero-grid">
           <div class="hero-copy reveal">
-            <p class="eyebrow">GDME LLC</p>
-            <h1>Residential service and technical builds with a hands-on approach.</h1>
+            <p class="eyebrow">GDME LLC · Gabrial McCauley</p>
+            <h1>Practical craftsmanship on site. Production software in the field.</h1>
             <p class="hero-text">
-              One side of my work supports homeowners through handyman services, repairs, and home improvement projects around the greater Grand Traverse County area. The other side highlights my technical portfolio—websites, software, and digital solutions built with care and discipline.
+              I lead two complementary practices under GDME LLC: hands-on property repairs, upgrades, and project support for homeowners and business owners in Greater Grand Traverse County, alongside full-stack mobile apps, web platforms, and 3D CAD systems built for real-world use.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#residential">Explore residential services</a>
-              <a class="btn btn-secondary" href="#technical">View technical portfolio</a>
+              <a class="btn btn-primary" href="#work">Explore featured work</a>
+              <a class="btn btn-secondary" href="#residential">Property services</a>
+            </div>
+            <div class="hero-meta-strip">
+              <span class="hero-meta-item">
+                <span class="hero-meta-dot" aria-hidden="true"></span>
+                Greater Grand Traverse County, MI
+              </span>
+              <span class="hero-meta-item">Android · Web · 3D CAD</span>
+              <span class="hero-meta-item">Homeowners and business owners</span>
             </div>
           </div>
+
           <div class="hero-panel reveal">
             <div class="service-split">
               <div class="panel-card panel-card--residential">
-                <span>Residential</span>
-                <h2>Handyman services, repairs, and home improvement.</h2>
-                <p>Thoughtful upgrades and dependable project execution for homeowners who want quality, clear communication, and lasting results.</p>
-                <a class="text-link" href="#residential">See residential services</a>
+                <span class="panel-card-tag">01 · Local Property Services</span>
+                <h2>Repairs, renovations, and commercial upkeep.</h2>
+                <p>Dependable hands-on craftsmanship and project coordination for homeowners and business owners who value clear communication and lasting work.</p>
+                <a class="text-link" href="#residential">See local services</a>
               </div>
               <div class="panel-card panel-card--technical">
-                <span>Technical</span>
-                <h2>Web development, apps, and digital systems.</h2>
-                <p>Custom websites, software solutions, and polished digital products built for modern businesses and brands.</p>
-                <a class="text-link" href="#technical">View technical portfolio</a>
+                <span class="panel-card-tag">02 · Software &amp; Product Engineering</span>
+                <h2>Mobile apps, web platforms, and CAD tooling.</h2>
+                <p>Production Android apps, custom web applications, and AI-assisted 3D engineering tools designed and shipped end to end.</p>
+                <a class="text-link" href="#work">View technical portfolio</a>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section reveal residential-section" id="residential">
-        <video class="residential-video" autoplay muted loop playsinline poster="media/Gabrial-McCauley-white-high-res.png">
+      <section class="section residential-section" id="residential">
+        <video class="residential-video" autoplay muted loop playsinline poster="media/brand-logo-web.png">
           <source src="media/Merge videos project - July 07, 2026 at 03.09.53.mp4" type="video/mp4" />
         </video>
-        <div class="residential-overlay"></div>
+        <div class="residential-overlay" aria-hidden="true"></div>
         <div class="container residential-content">
-          <div class="section-header">
-            <p class="eyebrow">Residential Services</p>
-            <h2>Handyman services and home improvement support for the greater Grand Traverse County area.</h2>
+          <div class="section-header reveal">
+            <p class="eyebrow">Property Services</p>
+            <h2>Dependable craftsmanship for homeowners and business owners across Greater Grand Traverse County.</h2>
           </div>
-          <div class="intro-panel">
-            <p>From repairs and practical fixes to small upgrades and project coordination, I support homeowners with dependable service, careful execution, and a clear process from start to finish.</p>
+          <div class="intro-panel reveal">
+            <p>From practical repairs and property maintenance to interior upgrades and project coordination, I support residential and commercial clients with clean execution and clear communication from start to finish.</p>
             <div class="social-link-row">
               <a class="social-link" href="https://www.facebook.com/profile.php?id=100076165932179" target="_blank" rel="noreferrer">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M13.5 22v-8.5h2.8l.4-3.2h-3.2V4.2c0-.9.3-1.6 1.6-1.6h1.7V.1C16.5.1 15.3 0 13.9 0c-2.5 0-4.2 1.5-4.2 4.3v2.4H7v3.2h2.7V22z"/>
+                  <path d="M13.5 22v-8.5h2.8l.4-3.2h-3.2V4.2c0-.9.3-1.6 1.6-1.6h1.7V.1C16.5.1 15.3 0 13.9 0c-2.5 0-4.2 1.5-4.2 4.3v2.4H7v3.2h2.7V22z" />
                 </svg>
                 <span>Follow on Facebook</span>
               </a>
             </div>
           </div>
-          <div class="service-grid">
-            <article class="service-card">
-              <h3>Renovations & upgrades</h3>
-              <p>Interior and exterior improvements designed to add value, function, and lasting appeal to your home.</p>
+          <div class="service-grid service-grid--three">
+            <article class="service-card reveal">
+              <span class="service-index">01</span>
+              <h3>Renovations &amp; upgrades</h3>
+              <p>Interior and exterior improvements engineered to add lasting function, durability, and curb appeal to homes and commercial spaces.</p>
             </article>
-            <article class="service-card">
-              <h3>Repairs & maintenance</h3>
-              <p>Reliable hands-on support for day-to-day fixes, wear-and-tear issues, and property upkeep.</p>
+            <article class="service-card reveal">
+              <span class="service-index">02</span>
+              <h3>Repairs &amp; maintenance</h3>
+              <p>Reliable hands-on support for day-to-day fixes, punch-list completion, wear-and-tear issues, and ongoing property upkeep.</p>
             </article>
-            <article class="service-card">
+            <article class="service-card reveal">
+              <span class="service-index">03</span>
               <h3>Project coordination</h3>
-              <p>Clear planning, communication, and execution so your project stays organized and on track.</p>
+              <p>Structured planning, scheduling, and direct communication so your project stays organized, transparent, and on track.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section-alt reveal" id="technical">
+      <section class="section section-alt" id="technical">
         <div class="container">
-          <div class="section-header">
-            <p class="eyebrow">Technical Services</p>
-            <h2>Technical services and a portfolio focused on modern digital products.</h2>
+          <div class="section-header reveal">
+            <p class="eyebrow">Technical Capabilities</p>
+            <h2>Full-stack product engineering from architecture to release.</h2>
+            <p class="section-lead">Every digital product I ship combines clear product thinking, resilient backend architecture, and clean user-facing design.</p>
           </div>
-          <div class="intro-panel intro-panel--alt">
-            <p>My technical work blends web development, software thinking, and polished execution for clients who need a professional online presence or a custom digital tool.</p>
-          </div>
-          <div class="service-grid">
-            <article class="service-card">
-              <h3>Custom websites</h3>
-              <p>Design-driven websites with strong brand voice, fast performance, and responsive layouts.</p>
-            </article>
-            <article class="service-card">
+          <div class="service-grid service-grid--two">
+            <article class="service-card reveal">
+              <span class="service-index">01</span>
               <h3>Web &amp; mobile apps</h3>
-              <p>High-performance web applications, progressive web apps, and production Android apps built for real-world use.</p>
+              <p>Production Android apps, progressive web apps, and high-performance client portals built for demanding real-world workflows.</p>
             </article>
-            <article class="service-card">
-              <h3>CAD &amp; 3D Plugins</h3>
-              <p>Specialized desktop plugins, procedural CAD tooling, and generative AI pipelines for digital fabrication.</p>
+            <article class="service-card reveal">
+              <span class="service-index">02</span>
+              <h3>Custom websites</h3>
+              <p>Design-driven brand websites with crisp editorial typography, fast load performance, and intentional desktop and mobile layouts.</p>
             </article>
-            <article class="service-card">
-              <h3>Digital strategy</h3>
-              <p>Launch support, automation ideas, and technical consulting that help your business grow.</p>
+            <article class="service-card reveal">
+              <span class="service-index">03</span>
+              <h3>CAD &amp; 3D plugins</h3>
+              <p>Specialized desktop plugins, procedural CAD pipelines, and vision-assisted AI workflows for digital fabrication.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="service-index">04</span>
+              <h3>Technical strategy &amp; launch</h3>
+              <p>Cloud infrastructure, Play Store publishing, billing integration, and release automation that carry products cleanly into production.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section reveal" id="work">
+      <section class="section" id="work">
         <div class="container">
-          <div class="section-header">
-            <p class="eyebrow">Technical Portfolio</p>
-            <h2>Selected work across mobile apps, 3D tooling, and digital products.</h2>
+          <div class="section-header reveal">
+            <p class="eyebrow">Selected Work</p>
+            <h2>Featured mobile apps, 3D tooling, and web platforms.</h2>
           </div>
+
           <div class="projects-grid">
-            <article class="project-card project-card--featured project-card--obra">
+            <article class="project-card project-card--featured project-card--obra reveal">
               <div class="featured-media-container featured-media-container--obra">
                 <img
                   src="media/obra_lingua/feature_graphic.png"
                   alt="Obra Lingua — Two-Way Voice Translator and Walkthrough Recap App for Construction and Trades"
-                  class="featured-project-banner featured-project-banner--contain"
+                  class="featured-project-banner"
                   loading="lazy"
                 />
               </div>
@@ -154,10 +207,27 @@
                     <span class="tech-pill">Gemini 3.8 Flash</span>
                     <span class="tech-pill">Next.js &amp; Firebase</span>
                   </div>
-                  <span class="release-badge">● v1.0.2 Production</span>
+                  <span class="release-badge">
+                    <span class="release-dot" aria-hidden="true"></span>
+                    v1.0.2 Production
+                  </span>
                 </div>
-                <h3>Obra Lingua</h3>
-                <p class="featured-tagline featured-tagline--teal">Two-Way Voice Translator &amp; Walkthrough Recap App for Construction &amp; Trades</p>
+
+                <div class="featured-title-row">
+                  <img
+                    src="media/obra_lingua/icon.png"
+                    alt="Obra Lingua app icon"
+                    class="project-app-icon"
+                    width="52"
+                    height="52"
+                    loading="lazy"
+                  />
+                  <div>
+                    <h3>Obra Lingua</h3>
+                    <p class="featured-tagline featured-tagline--teal">Two-Way Voice Translator &amp; Walkthrough Recap App for Construction &amp; Trades</p>
+                  </div>
+                </div>
+
                 <p class="featured-description">
                   A production Android app (Android 16 / API 36 TWA) and progressive web app built for general contractors, tradespeople, and homeowners working across language barriers. Powered by single-pass Gemini 3.8 Flash and a 54-concept residential construction trade glossary, it translates real framing, drywall, concrete, plumbing, electrical, and Spanglish terminology across 22 regional dialects in 12 languages—with instant QR browser pairing so the other person never needs to install an app or create an account.
                 </p>
@@ -165,28 +235,56 @@
                 <div class="featured-feature-grid">
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">🔗</span>
+                      <span class="feature-icon-box feature-icon-box--teal" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                          <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                          <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                          <path d="M14 14h3v3h-3zM19 14v3M14 19h7" />
+                        </svg>
+                      </span>
                       <strong>Lingua Link Zero-Install Join</strong>
                     </div>
                     <p>Tap to display a QR code or 6-character code. Crew members and homeowners scan once to join live in Chrome or Safari—auto-detecting their phone language with no app install or login.</p>
                   </div>
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">🗣️</span>
+                      <span class="feature-icon-box feature-icon-box--teal" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="m5 8 6 6" />
+                          <path d="m4 14 6-6 2-3" />
+                          <path d="M2 5h12" />
+                          <path d="M7 2h1" />
+                          <path d="m22 22-5-10-5 10" />
+                          <path d="M14 18h6" />
+                        </svg>
+                      </span>
                       <strong>Trade-Trained Across 22 Dialects</strong>
                     </div>
                     <p>Handles real building terms like furring strip, jack stud, soffit, screed, and 16 on center across 12 languages and 22 regional dialects (Spanish ×5, Mandarin &amp; Cantonese, Vietnamese ×3, Japanese ×2, and more).</p>
                   </div>
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">🎙️</span>
+                      <span class="feature-icon-box feature-icon-box--teal" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                          <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                          <line x1="12" y1="19" x2="12" y2="22" />
+                        </svg>
+                      </span>
                       <strong>Built for Noisy Walkthroughs</strong>
                     </div>
                     <p>Glove-friendly Push-to-Talk and two-way Hands-Free modes with half-duplex echo guard, a 60-second idle mic cutoff, Bluetooth earbuds, and Optical AR Glasses HUD + Watch support.</p>
                   </div>
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">📸</span>
+                      <span class="feature-icon-box feature-icon-box--teal" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="5" width="18" height="14" rx="2" />
+                          <circle cx="9" cy="10.5" r="1.5" />
+                          <path d="m21 15-4.5-4.5L7 19" />
+                        </svg>
+                      </span>
                       <strong>Bilingual Photo Recaps &amp; Privacy</strong>
                     </div>
                     <p>Generates 3–5 bullet agreement recaps in both languages with up to 2 attached photos ready to share via SMS or WhatsApp. Voice audio is processed in real time and never stored.</p>
@@ -194,9 +292,9 @@
                 </div>
 
                 <div class="project-meta featured-meta">
-                  <a href="https://play.google.com/store/apps/details?id=com.obralingua.myapp" class="btn btn-primary" target="_blank" rel="noreferrer">
-                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor">
-                      <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/>
+                  <a href="https://play.google.com/store/apps/details?id=com.obralingua.myapp" class="btn btn-primary--teal" target="_blank" rel="noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                      <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z" />
                     </svg>
                     Google Play Store
                   </a>
@@ -209,8 +307,9 @@
                 </div>
               </div>
             </article>
-            <article class="project-card project-card--featured">
-              <div class="featured-media-container">
+
+            <article class="project-card project-card--featured project-card--blender reveal">
+              <div class="featured-media-container featured-media-container--blender">
                 <img
                   src="media/blender_studio/hub_hero_banner.png"
                   alt="Blender Studio — Live Procedural CAD &amp; AI Modeling Bridge for OrcaSlicer"
@@ -221,16 +320,33 @@
               <div class="featured-project-content">
                 <div class="project-header-row">
                   <div class="project-badge-group">
-                    <span class="project-label project-label--accent">Flagship Project</span>
+                    <span class="project-label project-label--cobalt">Flagship Plugin</span>
                     <span class="tech-pill">OrcaSlicer Plugin</span>
                     <span class="tech-pill">Blender 5.2 LTS</span>
                     <span class="tech-pill">Procedural CAD</span>
                     <span class="tech-pill">Python &amp; AI</span>
                   </div>
-                  <span class="release-badge">● v1.2.8 Released</span>
+                  <span class="release-badge">
+                    <span class="release-dot" aria-hidden="true"></span>
+                    v1.2.8 Released
+                  </span>
                 </div>
-                <h3>Blender Studio</h3>
-                <p class="featured-tagline">Live Procedural CAD &amp; Multi-Modal AI Copilot for OrcaSlicer</p>
+
+                <div class="featured-title-row">
+                  <img
+                    src="media/blender_studio/icon.png"
+                    alt="Blender Studio app icon"
+                    class="project-app-icon"
+                    width="52"
+                    height="52"
+                    loading="lazy"
+                  />
+                  <div>
+                    <h3>Blender Studio</h3>
+                    <p class="featured-tagline featured-tagline--cobalt">Live Procedural CAD &amp; Multi-Modal AI Copilot for OrcaSlicer</p>
+                  </div>
+                </div>
+
                 <p class="featured-description">
                   A high-performance native Pages plugin connecting OrcaSlicer directly to an embedded or headless Blender 5.2 LTS CAD engine over a persistent bi-directional TCP socket (<code class="inline-code">:9999</code>). Eliminates traditional STL/STEP export friction with instant procedural generation, sub-second EEVEE viewport diagnostics, one-click automated plate delivery, watertight planar mesh bisecting, and an autonomous multi-modal AI CAD copilot powered by Gemini 3.8 and local Ollama models.
                 </p>
@@ -238,28 +354,53 @@
                 <div class="featured-feature-grid">
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">⚡</span>
+                      <span class="feature-icon-box feature-icon-box--cobalt" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" />
+                        </svg>
+                      </span>
                       <strong>Persistent TCP Socket Bridge</strong>
                     </div>
                     <p>Non-blocking async client/server handshake, live parameter syncing, and seamless background socket management with zero slicing latency.</p>
                   </div>
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">👁️</span>
+                      <span class="feature-icon-box feature-icon-box--cobalt" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+                          <circle cx="12" cy="12" r="3" />
+                        </svg>
+                      </span>
                       <strong>EEVEE Diagnostic Render Engine</strong>
                     </div>
-                    <p>5-in-1 multi-view visual inspection (Perspective, Orthographic, Wireframe, Clay, Heatmap, Normals) for instant pre-slice validation.</p>
+                    <p>Multi-angle visual inspection (Perspective, Orthographic, Wireframe, Clay, Heatmap, Normals) for instant pre-slice validation.</p>
                   </div>
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">✂️</span>
+                      <span class="feature-icon-box feature-icon-box--cobalt" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="m14.5 17.5-10-10" />
+                          <path d="m20 12-8 8" />
+                          <path d="M12 2v4" />
+                          <path d="M2 12h4" />
+                          <path d="M18 12h4" />
+                          <path d="M12 18v4" />
+                        </svg>
+                      </span>
                       <strong>Watertight Bisect &amp; Plate Slicing</strong>
                     </div>
                     <p>Interactive plane-based model cutting macro with auto-manifold cap filling, alignment pin generation, and multi-plate auto-distribution.</p>
                   </div>
                   <div class="feature-item">
                     <div class="feature-item-header">
-                      <span class="feature-icon">🤖</span>
+                      <span class="feature-icon-box feature-icon-box--cobalt" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M12 2v4" />
+                          <rect x="4" y="6" width="16" height="12" rx="3" />
+                          <path d="M9 12h.01M15 12h.01" />
+                          <path d="M9 15h6" />
+                        </svg>
+                      </span>
                       <strong>Multi-Modal AI CAD Assistant</strong>
                     </div>
                     <p>Closed-loop vision-driven generative CAD pipeline: prompt to geometry, render-inspect, self-correct, and send directly to the build plate.</p>
@@ -267,9 +408,9 @@
                 </div>
 
                 <div class="project-meta featured-meta">
-                  <a href="https://github.com/GDME-LLC/BlenderStudio" class="btn btn-primary" target="_blank" rel="noreferrer">
-                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18" fill="currentColor">
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                  <a href="https://github.com/GDME-LLC/BlenderStudio" class="btn btn-primary--cobalt" target="_blank" rel="noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
                     </svg>
                     GitHub Repository
                   </a>
@@ -282,75 +423,89 @@
                 </div>
               </div>
             </article>
-            <article class="project-card">
+
+            <article class="project-card reveal">
               <div>
                 <span class="project-label">E-commerce storefront</span>
                 <h3>Quixtikr</h3>
-                <p>One of the ecommerce sites I built for a retail brand. It is live, though it still has a few known bugs and refinement needs.</p>
+                <p>Live e-commerce storefront built for a retail brand, featuring custom product browsing and ongoing refinement.</p>
               </div>
               <div class="project-meta">
-                <a href="https://quixtikr.com" class="project-link" target="_blank" rel="noreferrer">Live site</a>
+                <a href="https://quixtikr.com" class="project-link" target="_blank" rel="noreferrer">Visit live site &rarr;</a>
               </div>
             </article>
-            <article class="project-card">
+
+            <article class="project-card reveal">
               <div>
                 <span class="project-label">AI cinema platform</span>
                 <h3>Ars Gratia</h3>
-                <p>Client project for an AI cinema and filmmaker platform with Supabase email sign-in, Cloudflare spam protection, Google auth, and Mux-powered video uploads and playback. It is currently still buggy.</p>
+                <p>Client AI cinema and filmmaker platform featuring Supabase email auth, Cloudflare Turnstile protection, Google OAuth, and Mux video uploads and playback—currently in active iteration.</p>
               </div>
               <div class="project-meta">
-                <a href="https://ars-gratia.com" class="project-link" target="_blank" rel="noreferrer">Live site</a>
+                <a href="https://ars-gratia.com" class="project-link" target="_blank" rel="noreferrer">Visit live site &rarr;</a>
               </div>
             </article>
-            <article class="project-card">
+
+            <article class="project-card reveal">
               <div>
                 <span class="project-label">Demo website</span>
                 <h3>ASITM</h3>
-                <p>Demo-stage website for a painting contractor, focused on presenting services clearly and supporting lead generation.</p>
+                <p>Lead-generation demo website for a regional painting contractor, engineered for clear service presentation and conversion.</p>
               </div>
               <div class="project-meta">
-                <a href="https://asitm.vercel.app" class="project-link" target="_blank" rel="noreferrer">Live demo</a>
+                <a href="https://asitm.vercel.app" class="project-link" target="_blank" rel="noreferrer">View live demo &rarr;</a>
               </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section reveal" id="about">
+      <section class="section section-alt" id="about">
         <div class="container about-grid">
-          <div>
-            <p class="eyebrow">About me</p>
-            <h2>I help startups and businesses stand out online.</h2>
+          <div class="about-copy reveal">
+            <p class="eyebrow">About GDME LLC</p>
+            <h2>Built on real-world discipline, shipped with senior-level craft.</h2>
             <p>
-              As founder of GDME LLC, I blend design, development, and product strategy to deliver digital experiences that feel polished and perform reliably. I enjoy building solutions that make brands more memorable and workflows more efficient.
+              As founder of GDME LLC, I bridge physical problem-solving and software engineering. Whether I am improving a property in Northern Michigan or shipping a production mobile app and cloud backend, the standard is identical: clean architecture, honest communication, and work that holds up under daily use.
             </p>
             <p>
-              My process is collaborative, detail-oriented, and focused on the right balance of form and function. Every project begins with a clear goal and ends with a website or app that feels professional in every detail.
+              Every project begins with a clear outcome and finishes with details that feel deliberate—both for local clients on site and teams relying on custom digital products.
             </p>
           </div>
-          <div class="stats-panel">
-            <div class="stat"><strong>Local focus</strong><span>Serving homeowners across the greater Grand Traverse County area</span></div>
-            <div class="stat"><strong>Hands-on work</strong><span>Repairs, upgrades, and practical project support</span></div>
-            <div class="stat"><strong>Remote-ready</strong><span>Web development for clients and teams that need reliable digital support</span></div>
+          <div class="stats-panel reveal">
+            <div class="stat">
+              <strong>Local focus</strong>
+              <span>Serving homeowners and business owners across the greater Grand Traverse County area</span>
+            </div>
+            <div class="stat">
+              <strong>Hands-on craft</strong>
+              <span>Practical repairs, upgrades, and dependable project execution</span>
+            </div>
+            <div class="stat">
+              <strong>Full-stack delivery</strong>
+              <span>Production mobile apps, web platforms, and custom 3D tooling shipped end to end</span>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section section-alt reveal" id="contact">
-        <div class="container contact-panel">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Ready to move your project forward?</h2>
-            <p>Send a message to discuss a new website, app, or digital product project. I can help with strategy, execution, and launch support.</p>
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-panel reveal">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Ready to move your project forward?</h2>
+              <p>Reach out to discuss a local property project, a custom website, or a software build. I can help from early planning through production launch.</p>
+            </div>
+            <a class="btn btn-primary" href="mailto:gabrial@gdmellccom.com">Email gabrial@gdmellccom.com</a>
           </div>
-          <a class="btn btn-primary" href="mailto:gabrial@gdmellccom.com">Email gabrial@gdmellccom.com</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© 2026 Gabrial McCauley · GDME LLC</p>
+        <p>&copy; 2026 Gabrial McCauley &middot; GDME LLC</p>
         <div class="footer-links">
           <a href="https://github.com/GDME-LLC" target="_blank" rel="noreferrer">GitHub</a>
           <a href="https://gdme.llc" target="_blank" rel="noreferrer">Live site</a>
@@ -359,26 +514,86 @@
     </footer>
 
     <script>
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const revealElements = document.querySelectorAll('.reveal');
+      (function () {
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const siteNav = document.querySelector('#primary-nav');
 
-      if (prefersReducedMotion) {
-        revealElements.forEach((el) => el.classList.add('is-visible'));
-      } else {
+        if (menuToggle && siteNav) {
+          const closeMenu = () => {
+            siteNav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+          };
+
+          menuToggle.addEventListener('click', () => {
+            const isOpen = siteNav.classList.toggle('is-open');
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+          });
+
+          siteNav.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', closeMenu);
+          });
+
+          document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+              closeMenu();
+            }
+          });
+
+          window.addEventListener('resize', () => {
+            if (window.innerWidth >= 900) {
+              closeMenu();
+            }
+          });
+        }
+
+        const revealElements = Array.from(document.querySelectorAll('.reveal'));
+        const showElement = (el) => el.classList.add('is-visible');
+
+        if (!document.documentElement.classList.contains('js-ready')) {
+          revealElements.forEach(showElement);
+          return;
+        }
+
+        const revealVisibleAndAbove = () => {
+          const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
+          revealElements.forEach((el) => {
+            if (el.classList.contains('is-visible')) return;
+            const rect = el.getBoundingClientRect();
+            if (rect.top <= viewportHeight + 40) {
+              showElement(el);
+            }
+          });
+        };
+
         const revealObserver = new IntersectionObserver(
           (entries, observer) => {
             entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
+              if (entry.isIntersecting || entry.boundingClientRect.top <= (window.innerHeight || 0)) {
+                showElement(entry.target);
                 observer.unobserve(entry.target);
               }
             });
           },
-          { threshold: 0.15 }
+          { threshold: 0, rootMargin: '0px 0px -24px 0px' }
         );
 
         revealElements.forEach((el) => revealObserver.observe(el));
-      }
+        revealVisibleAndAbove();
+
+        let scrollTicking = false;
+        window.addEventListener(
+          'scroll',
+          () => {
+            if (scrollTicking) return;
+            scrollTicking = true;
+            window.requestAnimationFrame(() => {
+              revealVisibleAndAbove();
+              scrollTicking = false;
+            });
+          },
+          { passive: true }
+        );
+      })();
     </script>
   </body>
 </html>
