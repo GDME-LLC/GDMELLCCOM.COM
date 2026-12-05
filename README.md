@@ -26,6 +26,7 @@ A modern, responsive, high-performance static portfolio showcasing residential s
 - `mobile.css` — Dedicated mobile optimization (`max-width: 899px`) with collapsible navigation drawer, thumb-friendly full-width CTAs, and single-column card cadence.
 - `media/` — High-resolution brand assets, video showcases, and project media.
   - `media/brand-logo-web.png` — Trimmed web-optimized header signature logo.
+  - `media/certifications/` — Verified Buildertrend Learning Academy Admin Certification PDF and PNG preview featured in Residential Services.
   - `media/obra_lingua/` — Obra Lingua Play Store feature graphic and app icon.
   - `media/blender_studio/` — Blender Studio banner, diagnostic view showcases, and icons.
 

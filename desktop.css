@@ -114,6 +114,14 @@
   align-items: center;
 }
 
+.credential-card {
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
+  align-items: center;
+  gap: 2.25rem;
+  margin-top: 1.75rem;
+  padding: 2rem 2.25rem;
+}
+
 /* Desktop Portfolio Grid */
 .projects-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
