@@ -21,7 +21,7 @@ A modern, responsive, high-performance static portfolio showcasing residential s
 ## Site Structure
 
 - `index.html` — Semantic HTML5 structure with responsive header drawer, hero, property services video showcase, technical capabilities, featured portfolio grid, and contact section.
-- `styles.css` — Shared design tokens, typography, obsidian theme surfaces, button system, uncropped featured banners, and progressive-enhancement reveal rules.
+- `styles.css` — Shared design tokens, editorial typography (`Fraunces`, `Source Sans 3`, `DM Mono`), warm-charcoal architectural surfaces, button system, uncropped featured banners, and progressive-enhancement reveal rules.
 - `desktop.css` — Dedicated desktop optimization (`min-width: 900px`) with wide editorial grid proportions, 2×2 feature blocks, and asymmetric hero split.
 - `mobile.css` — Dedicated mobile optimization (`max-width: 899px`) with collapsible navigation drawer, thumb-friendly full-width CTAs, and single-column card cadence.
 - `media/` — High-resolution brand assets, video showcases, and project media.

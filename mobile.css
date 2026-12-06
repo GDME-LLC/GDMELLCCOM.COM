@@ -47,8 +47,8 @@ body {
   flex-direction: column;
   gap: 0.25rem;
   padding: 0.75rem;
-  border-radius: 18px;
-  background: rgba(11, 15, 24, 0.97);
+  border-radius: 12px;
+  background: rgba(22, 21, 18, 0.98);
   border: 1px solid var(--border-medium);
   box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55);
   backdrop-filter: blur(20px);
@@ -91,9 +91,9 @@ body {
 
 .hero-copy h1 {
   margin: 0 0 1rem;
-  font-size: clamp(2rem, 8vw, 2.6rem);
-  line-height: 1.1;
-  letter-spacing: -0.03em;
+  font-size: clamp(2rem, 8vw, 2.55rem);
+  line-height: 1.11;
+  letter-spacing: -0.02em;
 }
 
 .hero-text {
@@ -129,7 +129,7 @@ body {
 
 .panel-card {
   padding: 1.35rem;
-  border-radius: 18px;
+  border-radius: 12px;
 }
 
 /* Mobile Residential & Technical Sections */
@@ -139,7 +139,7 @@ body {
 
 .intro-panel {
   padding: 1.25rem;
-  border-radius: 18px;
+  border-radius: 12px;
   margin-bottom: 1.25rem;
 }
 
@@ -161,7 +161,7 @@ body {
 .project-card,
 .stats-panel,
 .contact-panel {
-  border-radius: 18px;
+  border-radius: 12px;
 }
 
 .service-card {
@@ -173,7 +173,7 @@ body {
   gap: 1.35rem;
   margin-top: 1.25rem;
   padding: 1.35rem;
-  border-radius: 18px;
+  border-radius: 12px;
 }
 
 .credential-actions {
@@ -196,11 +196,11 @@ body {
 .project-card--featured {
   padding: 1.25rem;
   gap: 1.25rem;
-  border-radius: 20px;
+  border-radius: 14px;
 }
 
 .featured-media-container {
-  border-radius: 14px;
+  border-radius: 10px;
 }
 
 .project-badge-group {
@@ -235,7 +235,7 @@ body {
 
 .feature-item {
   padding: 1rem;
-  border-radius: 14px;
+  border-radius: 10px;
 }
 
 .featured-meta {
@@ -272,7 +272,7 @@ body {
 
 .stat {
   padding: 1.1rem;
-  border-radius: 14px;
+  border-radius: 10px;
 }
 
 .contact-panel {

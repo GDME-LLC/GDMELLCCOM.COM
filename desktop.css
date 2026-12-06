@@ -51,7 +51,7 @@
   right: 0;
   bottom: 0;
   height: 1.5px;
-  background: #60a5fa;
+  background: var(--accent-copper-light);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.22s ease;
@@ -75,9 +75,9 @@
 
 .hero-copy h1 {
   margin: 0 0 1.35rem;
-  font-size: clamp(2.7rem, 4vw, 3.75rem);
-  line-height: 1.07;
-  letter-spacing: -0.035em;
+  font-size: clamp(2.7rem, 4vw, 3.7rem);
+  line-height: 1.09;
+  letter-spacing: -0.025em;
 }
 
 .hero-text {
